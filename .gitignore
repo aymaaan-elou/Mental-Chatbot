@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.csv
+models/
+results/
+.env
+.env.*
+inspect_data.py
+test_model.py
